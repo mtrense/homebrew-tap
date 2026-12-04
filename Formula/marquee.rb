@@ -2,30 +2,30 @@
 class Marquee < Formula
   desc "Markdown toolkit for the terminal: lint, format, query, transform and render"
   homepage "https://github.com/mtrense/marquee"
-  version "0.3.0"
+  version "0.4.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/mtrense/marquee/releases/download/v0.3.0/mrq-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c01153f72f14cfc574743fe55d1706a4badc52e490d4fd2a9b661e0c401b6eb2"
+      url "https://github.com/mtrense/marquee/releases/download/v0.4.0/mrq-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a63fb484fd906efe60be2c59176246f700c5a48ed9408067cb3f8851566484f7"
     end
 
     on_intel do
-      url "https://github.com/mtrense/marquee/releases/download/v0.3.0/mrq-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "89cf55def147585fa4369d2248a05265e7c43ebfe38a360136d7ce644961b8af"
+      url "https://github.com/mtrense/marquee/releases/download/v0.4.0/mrq-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8152f74ee76ddd62c1747b191f63fd24f08536551c00c5cbb4a8de650f89c4ec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mtrense/marquee/releases/download/v0.3.0/mrq-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "682af03ab2be24dcd1b00b572a7b3df044f0f704900d280f0f648f05826095fb"
+      url "https://github.com/mtrense/marquee/releases/download/v0.4.0/mrq-v0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ce5ad4c97ee5dfb5f14e41b9541149cd506da341913008e197f5195702518b7e"
     end
 
     on_intel do
-      url "https://github.com/mtrense/marquee/releases/download/v0.3.0/mrq-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b46468520f1415d96920b8828da944452350c514c4f150492699076cdea27788"
+      url "https://github.com/mtrense/marquee/releases/download/v0.4.0/mrq-v0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "bafe4fa04215a6a04a1b039bac34c6c75907092bef47eed22f32908954295b99"
     end
   end
 
